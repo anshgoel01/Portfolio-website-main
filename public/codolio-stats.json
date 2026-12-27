@@ -3,7 +3,7 @@
   "easySolved": 126,
   "mediumSolved": 204,
   "hardSolved": 55,
-  "rank": 2378,
+  "rank": 2384,
   "streak": 0,
   "rating": 1885,
   "maxStreak": 55,
@@ -52,34 +52,6 @@
     "icon": "https://assets.leetcode.com/static_assets/others/Top_SQL_50.png"
   },
   "githubContributions": [
-    {
-      "date": "2025-12-21",
-      "count": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0
-    },
     {
       "date": "2025-12-28",
       "count": 0
@@ -1535,7 +1507,11 @@
     {
       "date": "2026-12-26",
       "count": 0
+    },
+    {
+      "date": "2026-12-27",
+      "count": 0
     }
   ],
-  "lastUpdated": "2026-12-26T08:29:10.947Z"
+  "lastUpdated": "2026-12-27T08:35:34.048Z"
 }
